@@ -4,7 +4,7 @@ Welcome to the mikode wiki!
 
 Based on Atmel AVR
 
-[AddWithCarry](/AddWithCarry)
+[AddWithCarry](/wiki/AddWithCarry)
 
 [Add](/Add)
 
