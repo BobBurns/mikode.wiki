@@ -4,13 +4,13 @@ Welcome to the mikode wiki!
 
 Based on Atmel AVR
 
-[AddWithCarry](/wiki/AddWithCarry)
+[AddWithCarry](/BobBurns/mikode/wiki/AddWithCarry)
 
-[Add](/Add)
+[Add](/BobBurns/mikode/wiki/Add)
 
-[AddImmWord](/Instruction Set/AddImmWord)
+[AddImmWord](/BobBurns/mikode/wiki/AddImmWord)
 
-[And](/Instruction Set/And)
+[And](/BobBurns/mikode/wiki/And)
 
 [AndImm](/Instruction Set/AndImm)
 
