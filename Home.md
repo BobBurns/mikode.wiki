@@ -12,50 +12,47 @@ Based on Atmel AVR
 
 [And](/BobBurns/mikode/wiki/And)
 
-[AndImm](/Instruction Set/AndImm)
+[AndImm](/BobBurns/mikode/wiki/AndImm)
 
-[ArithShiftRt](/Instruction Set/ArithShiftRt)
+[ArithShiftRt](/BobBurns/mikode/wiki//wiki/ArithShiftRt)
 
-[BitClear](/Instruction Set/BitClear)
+[BitClear](/BobBurns/mikode/wiki/BitClear)
 
-[BitLoad](/Instruction Set/BitLoad)
+[BitLoad](/BobBurns/mikode/wiki/BitLoad)
 
-[BranchBitClr](/Instruction Set/BranchBitClr)
+[BranchBitClr](/BobBurns/mikode/wiki/BranchBitClr)
 
-[BranchBitSet](/Instruction Set/BranchBitSet)
+[BranchBitSet](/BobBurns/mikode/wiki/BranchBitSet)
 
-[BranchCarryClr](/Instruction Set/BranchCarryClr)
+[BranchCarryClr](/BobBurns/mikode/wiki/BranchCarryClr)
 
-[BranchCarrySet](/Instruction Set/BranchCarrySet)
+[BranchCarrySet](/BobBurns/mikode/wiki/BranchCarrySet)
 
-[Break](/Instruction Set/Break)
+[Break](/BobBurns/mikode/wiki/Break)
 
-[BranchEqu](/Instruction Set/BranchEqu)
+[BranchEqu](/BobBurns/mikode/wiki/BranchEqu)
 
-[BranchGrEqu](/Instruction Set/BranchGrEqu)
+[BranchGrEqu](/BobBurns/mikode/wiki/BranchGrEqu)
 
-[BranchLower](/Instruction Set/BranchLower)
+[BranchLower](/BobBurns/mikode/wiki/BranchLower)
 
-[BranchLessThan](/Instruction Set/BranchLessThan)
+[BranchLessThan](/BobBurns/mikode/wiki/BranchLessThan)
 
-[BranchMinus](/Instruction Set/BranchMinus)
+[BranchMinus](/BobBurns/mikode/wiki/BranchMinus)
 
-[BranchNotEqu](/Instruction Set/BranchNotEqu)
+[BranchNotEqu](/BobBurns/mikode/wiki/BranchNotEqu)
 
-[BranchPlus](/Instruction Set/BranchPlus)
+[BranchPlus](/BobBurns/mikode/wiki/BranchPlus)
 
-[BranchSameHigh](/Instruction Set/BranchSameHigh)
+[BranchSameHigh](/BobBurns/mikode/wiki/BranchSameHigh)
 
-[BranchTClr](/Instruction Set/BranchTClr)
+[BranchTClr](/BobBurns/mikode/wiki/BranchTClr)
 
-[BranchTSet](/Instruction Set/BranchTSet)
+[BranchTSet](/BobBurns/mikode/wiki/BranchTSet)
 
-[BranchOverClr](/Instruction Set/BranchOverClr)
+[BranchOverClr](/BobBurns/mikode/wiki/BranchOverClr)
 
-[BranchOverSet](/Instruction Set/BranchOverSet)
-
-
-
+[BranchOverSet](/BobBurns/mikode/wiki/BranchOverSet)
 
 
 
