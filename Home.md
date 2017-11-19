@@ -4,9 +4,9 @@ Welcome to the mikode wiki!
 
 Based on Atmel AVR
 
-[AddWithCarry](/Instruction Set/AddWithCarry)
+[AddWithCarry](/AddWithCarry)
 
-[Add](/Instruction Set/Add)
+[Add](/Add)
 
 [AddImmWord](/Instruction Set/AddImmWord)
 
