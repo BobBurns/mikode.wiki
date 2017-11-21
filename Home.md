@@ -14,7 +14,7 @@ Based on Atmel AVR
 
 [AndImm](/BobBurns/mikode/wiki/AndImm)
 
-[ArithShiftRt](/BobBurns/mikode/wiki//wiki/ArithShiftRt)
+[ArithShiftRt](/BobBurns/mikode/wiki/ArithShiftRt)
 
 [BitClear](/BobBurns/mikode/wiki/BitClear)
 
