@@ -1,6 +1,12 @@
 Welcome to the mikode wiki!
+## Abbreviations
 
-# Mikode Instruction Set
+SREG 	Status Register
+
+PC	Program Counter
+
+
+## Mikode Instruction Set
 
 Based on Atmel AVR
 
