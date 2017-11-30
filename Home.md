@@ -95,3 +95,5 @@ Based on Atmel AVR
 [CompareSkipEqu](/BobBurns/mikode/wiki/CompareSkipEqu)
 
 [Decrement](/BobBurns/mikode/wiki/Decrement)
+
+[ExclusiveOr](/BobBurns/mikode/wiki/ExclusiveOr)
