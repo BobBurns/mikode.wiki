@@ -2,7 +2,7 @@
 
 Operation:
 
-Rd = Rd &#22BB; Rr
+Rd = Rd &#8891; Rr
 
 Syntax:
 
