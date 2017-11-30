@@ -2,7 +2,7 @@
 
 Operation:
 
-Rd <- Rd &#22bb; Rd
+Rd <- Rd &#22BB; Rd
 
 Syntax:
 
