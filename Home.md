@@ -76,3 +76,22 @@ Based on Atmel AVR
 
 [ClearNegF](/BobBurns/mikode/wiki/ClearNegF)
 
+[ClearReg](/BobBurns/mikode/wiki/ClearReg)
+
+[ClearSignF](/BobBurns/mikode/wiki/ClearSignF)
+
+[ClearTranF](/BobBurns/mikode/wiki/ClearTranF)
+
+[ClearOverflowF](/BobBurns/mikode/wiki/ClearOverflowF)
+
+[ClearZeroF](/BobBurns/mikode/wiki/ClearZeroF)
+
+[Compliment](/BobBurns/mikode/wiki/Compliment)
+
+[CompareCarry](/BobBurns/mikode/wiki/CompareCarry)
+
+[CompareImm](/BobBurns/mikode/wiki/CompareImm)
+
+[CompareSkipEqu](/BobBurns/mikode/wiki/CompareSkipEqu)
+
+[Decrement](/BobBurns/mikode/wiki/Decrement)
