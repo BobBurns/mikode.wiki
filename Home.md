@@ -60,5 +60,19 @@ Based on Atmel AVR
 
 [BranchOverSet](/BobBurns/mikode/wiki/BranchOverSet)
 
+[BranchPlus](/BobBurns/mikode/wiki/BranchPlus)
 
+[BranchSameHigh](/BobBurns/mikode/wiki/BranchSameHigh)
+
+[BranchTClr](/BobBurns/mikode/wiki/BranchTClr)
+
+[BranchTSet](/BobBurns/mikode/wiki/BranchTSet)
+
+[Call](/BobBurns/mikode/wiki/Call)
+
+[ClearBitsReg](/BobBurns/mikode/wiki/ClearBitsReg)
+
+[ClearCarryF](/BobBurns/mikode/wiki/ClearCarryF)
+
+[ClearNegF](/BobBurns/mikode/wiki/ClearNegF)
 
