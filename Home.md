@@ -5,12 +5,24 @@ SREG 	Status Register
 
 PC	Program Counter
 
+Rd	Destination Register
+
+Rr	Source Register
+
+K	constant Value
+
+k	constant address
+
+b	bit
+
+s	bit in status register
+
 
 ## Mikode Instruction Set
 
 Based on Atmel AVR
 
-[AddWithCarry](/BobBurns/mikode/wiki/AddWithCarry)
+[AddWithC](/BobBurns/mikode/wiki/AddWithC)
 
 [Add](/BobBurns/mikode/wiki/Add)
 
@@ -139,3 +151,19 @@ Based on Atmel AVR
 [Push](/BobBurns/mikode/wiki/Push)
 
 [Return](/BobBurns/mikode/wiki/Pop)
+
+[RotateLeft](/BobBurns/mikode/wiki/RotateLeft)
+
+[RotateRight](/BobBurns/mikode/wiki/RotateRight)
+
+[SubtractWithC](/BobBurns/mikode/wiki/SubtractWithC)
+
+[SubtractImmC](/BobBurns/mikode/wiki/SubtractImmC)
+
+[SubtractImmWord](/BobBurns/mikode/wiki/SubtractImmWord)
+
+[SetBitsReg](/BobBurns/mikode/wiki/SetBitsReg)
+
+[SkipBitRegClr](/BobBurns/mikode/wiki/SkipBitRegClr)
+
+[SkipBitRegSet](/BobBurns/mikode/wiki/SkipBitRegSet)

@@ -1,10 +1,10 @@
-**AddWithCarry**
+**AddWithC**
 
 Rd <- Rd + Rr + C
 
 Syntax:
 
-`AddWithCarry Rd,Rr`
+`AddWithC Rd,Rr`
 
 Opcode:
 
@@ -25,5 +25,5 @@ LoadImm      r11,0x02
 LoadImm      r12,0xf0
 LoadImm      r13,0x00
 Add          r10,r12
-AddWithCarry r11,13
+AddWithC r11,13
 ```
