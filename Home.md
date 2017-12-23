@@ -17,6 +17,15 @@ b	bit
 
 s	bit in status register
 
+## Assembler Directives and Special Instructions
+
+.org  - set address
+
+.def  - define register
+
+.equ  - equate variable to value
+
+.db   - data byte. 
 
 ## Memory
 
